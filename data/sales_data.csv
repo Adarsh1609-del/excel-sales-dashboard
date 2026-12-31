@@ -1,0 +1,241 @@
+order_id,order_date,region,category,product,channel,units_sold,unit_price_inr,discount_pct,revenue_inr
+ORD-1001,2025-01-03,Central,Clothing,Denim Jeans,Retail Store,15,1899,5,27061
+ORD-1002,2025-01-03,South,Electronics,Power Bank,Online,37,1499,10,49917
+ORD-1003,2025-01-07,North,Electronics,Wireless Earbuds,Distributor,11,2499,0,27489
+ORD-1004,2025-01-09,North,Clothing,Cotton T-Shirt,Retail Store,15,799,10,10786
+ORD-1005,2025-01-10,East,Office Supplies,Monitor Stand,Distributor,8,1799,0,14392
+ORD-1006,2025-01-12,West,Clothing,Running Shoes,Online,20,2999,5,56981
+ORD-1007,2025-01-12,South,Electronics,Wireless Earbuds,Online,18,2499,0,44982
+ORD-1008,2025-01-12,West,Electronics,Smart Watch,Distributor,14,5999,0,83986
+ORD-1009,2025-01-15,West,Home & Kitchen,Mixer Grinder,Retail Store,21,3299,10,62351
+ORD-1010,2025-01-18,North,Home & Kitchen,Dinner Set,Online,2,2199,15,3738
+ORD-1011,2025-01-18,East,Home & Kitchen,Air Fryer,Online,14,6499,5,86437
+ORD-1012,2025-01-23,South,Home & Kitchen,Air Fryer,Retail Store,4,6499,0,25996
+ORD-1013,2025-01-23,South,Home & Kitchen,Table Lamp,Distributor,28,1299,0,36372
+ORD-1014,2025-01-27,East,Clothing,Winter Jacket,Online,4,3499,0,13996
+ORD-1015,2025-02-04,West,Clothing,Cotton T-Shirt,Online,5,799,15,3396
+ORD-1016,2025-02-07,West,Home & Kitchen,Mixer Grinder,Retail Store,22,3299,0,72578
+ORD-1017,2025-02-08,Central,Clothing,Denim Jeans,Distributor,18,1899,0,34182
+ORD-1018,2025-02-10,West,Clothing,Running Shoes,Distributor,7,2999,5,19943
+ORD-1019,2025-02-13,West,Clothing,Cotton T-Shirt,Retail Store,19,799,0,15181
+ORD-1020,2025-02-13,Central,Clothing,Winter Jacket,Retail Store,11,3499,0,38489
+ORD-1021,2025-02-14,South,Home & Kitchen,Mixer Grinder,Distributor,27,3299,5,84619
+ORD-1022,2025-02-16,West,Office Supplies,Desk Organizer,Retail Store,26,899,0,23374
+ORD-1023,2025-02-17,East,Home & Kitchen,Mixer Grinder,Retail Store,13,3299,0,42887
+ORD-1024,2025-02-19,West,Electronics,Wireless Earbuds,Distributor,14,2499,5,33237
+ORD-1025,2025-02-21,Central,Clothing,Cotton T-Shirt,Retail Store,19,799,0,15181
+ORD-1026,2025-02-21,West,Electronics,Bluetooth Speaker,Retail Store,20,3499,5,66481
+ORD-1027,2025-02-22,South,Electronics,Wireless Earbuds,Retail Store,28,2499,0,69972
+ORD-1028,2025-02-25,West,Home & Kitchen,Table Lamp,Distributor,11,1299,5,13575
+ORD-1029,2025-02-28,South,Electronics,Wireless Earbuds,Retail Store,16,2499,15,33986
+ORD-1030,2025-02-28,North,Home & Kitchen,Air Fryer,Online,17,6499,0,110483
+ORD-1031,2025-02-28,Central,Electronics,Power Bank,Distributor,10,1499,5,14240
+ORD-1032,2025-03-03,South,Clothing,Running Shoes,Retail Store,35,2999,0,104965
+ORD-1033,2025-03-06,West,Home & Kitchen,Mixer Grinder,Distributor,19,3299,0,62681
+ORD-1034,2025-03-08,West,Office Supplies,Desk Organizer,Retail Store,21,899,10,16991
+ORD-1035,2025-03-10,West,Electronics,Wireless Earbuds,Distributor,9,2499,5,21366
+ORD-1036,2025-03-15,South,Office Supplies,Monitor Stand,Distributor,23,1799,10,37239
+ORD-1037,2025-03-16,South,Electronics,Smart Watch,Retail Store,12,5999,0,71988
+ORD-1038,2025-03-17,North,Electronics,Wireless Earbuds,Distributor,11,2499,0,27489
+ORD-1039,2025-03-20,North,Electronics,Power Bank,Retail Store,9,1499,0,13491
+ORD-1040,2025-03-20,West,Clothing,Cotton T-Shirt,Online,19,799,10,13663
+ORD-1041,2025-03-23,West,Office Supplies,Office Chair,Online,10,8999,0,89990
+ORD-1042,2025-04-02,West,Electronics,Bluetooth Speaker,Retail Store,18,3499,0,62982
+ORD-1043,2025-04-04,North,Electronics,Power Bank,Distributor,16,1499,10,21586
+ORD-1044,2025-04-05,West,Office Supplies,Monitor Stand,Online,20,1799,0,35980
+ORD-1045,2025-04-05,Central,Clothing,Cotton T-Shirt,Distributor,19,799,5,14422
+ORD-1046,2025-04-05,West,Electronics,Bluetooth Speaker,Online,4,3499,0,13996
+ORD-1047,2025-04-07,North,Electronics,Power Bank,Online,23,1499,5,32753
+ORD-1048,2025-04-08,West,Home & Kitchen,Table Lamp,Distributor,9,1299,15,9937
+ORD-1049,2025-04-10,South,Clothing,Running Shoes,Distributor,13,2999,0,38987
+ORD-1050,2025-04-12,West,Home & Kitchen,Mixer Grinder,Retail Store,13,3299,5,40743
+ORD-1051,2025-04-17,North,Home & Kitchen,Dinner Set,Distributor,7,2199,5,14623
+ORD-1052,2025-04-18,North,Electronics,Power Bank,Distributor,8,1499,0,11992
+ORD-1053,2025-04-18,South,Clothing,Cotton T-Shirt,Online,12,799,15,8150
+ORD-1054,2025-04-19,West,Clothing,Cotton T-Shirt,Online,16,799,5,12145
+ORD-1055,2025-04-19,South,Electronics,Smart Watch,Online,1,5999,10,5399
+ORD-1056,2025-04-20,North,Electronics,Smart Watch,Online,9,5999,15,45892
+ORD-1057,2025-04-21,South,Electronics,Wireless Earbuds,Retail Store,13,2499,10,29238
+ORD-1058,2025-04-21,West,Home & Kitchen,Mixer Grinder,Retail Store,24,3299,10,71258
+ORD-1059,2025-04-21,South,Home & Kitchen,Mixer Grinder,Retail Store,7,3299,15,19629
+ORD-1060,2025-04-22,North,Electronics,Wireless Earbuds,Retail Store,6,2499,15,12745
+ORD-1061,2025-05-01,South,Electronics,Power Bank,Retail Store,23,1499,5,32753
+ORD-1062,2025-05-01,South,Electronics,Bluetooth Speaker,Distributor,15,3499,10,47236
+ORD-1063,2025-05-04,West,Electronics,Smart Watch,Distributor,7,5999,0,41993
+ORD-1064,2025-05-05,North,Clothing,Winter Jacket,Online,13,3499,5,43213
+ORD-1065,2025-05-06,North,Office Supplies,Desk Organizer,Retail Store,26,899,0,23374
+ORD-1066,2025-05-07,South,Clothing,Denim Jeans,Online,10,1899,0,18990
+ORD-1067,2025-05-13,North,Electronics,Power Bank,Online,21,1499,0,31479
+ORD-1068,2025-05-13,West,Home & Kitchen,Air Fryer,Distributor,27,6499,10,157926
+ORD-1069,2025-05-16,North,Electronics,Bluetooth Speaker,Retail Store,11,3499,0,38489
+ORD-1070,2025-05-19,Central,Electronics,Wireless Earbuds,Online,3,2499,15,6372
+ORD-1071,2025-05-21,West,Home & Kitchen,Mixer Grinder,Retail Store,30,3299,0,98970
+ORD-1072,2025-05-23,South,Office Supplies,Office Chair,Online,22,8999,15,168281
+ORD-1073,2025-05-26,West,Electronics,Power Bank,Distributor,24,1499,15,30580
+ORD-1074,2025-05-26,West,Office Supplies,Desk Organizer,Distributor,2,899,0,1798
+ORD-1075,2025-05-28,East,Clothing,Winter Jacket,Distributor,13,3499,5,43213
+ORD-1076,2025-05-28,South,Office Supplies,Monitor Stand,Retail Store,16,1799,0,28784
+ORD-1077,2025-06-02,South,Home & Kitchen,Air Fryer,Retail Store,22,6499,0,142978
+ORD-1078,2025-06-03,South,Electronics,Wireless Earbuds,Online,24,2499,10,53978
+ORD-1079,2025-06-03,East,Electronics,Smart Watch,Distributor,1,5999,10,5399
+ORD-1080,2025-06-06,North,Clothing,Denim Jeans,Distributor,19,1899,10,32473
+ORD-1081,2025-06-06,North,Clothing,Denim Jeans,Online,1,1899,10,1709
+ORD-1082,2025-06-06,East,Home & Kitchen,Dinner Set,Distributor,5,2199,10,9896
+ORD-1083,2025-06-12,South,Electronics,Wireless Earbuds,Online,23,2499,10,51729
+ORD-1084,2025-06-13,South,Home & Kitchen,Air Fryer,Retail Store,9,6499,0,58491
+ORD-1085,2025-06-13,Central,Clothing,Running Shoes,Distributor,19,2999,5,54132
+ORD-1086,2025-06-15,East,Electronics,Power Bank,Distributor,18,1499,10,24284
+ORD-1087,2025-06-15,South,Electronics,Power Bank,Distributor,4,1499,0,5996
+ORD-1088,2025-06-17,South,Office Supplies,Office Chair,Online,21,8999,15,160632
+ORD-1089,2025-06-18,North,Electronics,Power Bank,Retail Store,10,1499,0,14990
+ORD-1090,2025-06-21,South,Home & Kitchen,Table Lamp,Retail Store,1,1299,0,1299
+ORD-1091,2025-06-23,East,Electronics,Bluetooth Speaker,Distributor,14,3499,0,48986
+ORD-1092,2025-06-23,South,Office Supplies,Office Chair,Retail Store,8,8999,10,64793
+ORD-1093,2025-07-01,South,Clothing,Winter Jacket,Distributor,14,3499,15,41638
+ORD-1094,2025-07-03,West,Office Supplies,Monitor Stand,Retail Store,32,1799,10,51811
+ORD-1095,2025-07-03,West,Home & Kitchen,Table Lamp,Retail Store,28,1299,10,32735
+ORD-1096,2025-07-03,East,Home & Kitchen,Table Lamp,Retail Store,6,1299,0,7794
+ORD-1097,2025-07-04,West,Electronics,Smart Watch,Retail Store,18,5999,5,102583
+ORD-1098,2025-07-06,West,Home & Kitchen,Dinner Set,Distributor,19,2199,0,41781
+ORD-1099,2025-07-08,South,Electronics,Bluetooth Speaker,Online,16,3499,10,50386
+ORD-1100,2025-07-09,North,Office Supplies,Office Chair,Retail Store,13,8999,0,116987
+ORD-1101,2025-07-09,North,Clothing,Running Shoes,Retail Store,22,2999,10,59380
+ORD-1102,2025-07-09,North,Home & Kitchen,Table Lamp,Online,7,1299,0,9093
+ORD-1103,2025-07-12,East,Electronics,Bluetooth Speaker,Distributor,13,3499,10,40938
+ORD-1104,2025-07-14,West,Clothing,Running Shoes,Retail Store,17,2999,5,48434
+ORD-1105,2025-07-15,North,Electronics,Power Bank,Online,7,1499,0,10493
+ORD-1106,2025-07-16,Central,Electronics,Bluetooth Speaker,Online,1,3499,5,3324
+ORD-1107,2025-07-17,North,Office Supplies,Desk Organizer,Distributor,13,899,0,11687
+ORD-1108,2025-07-19,Central,Electronics,Bluetooth Speaker,Online,13,3499,5,43213
+ORD-1109,2025-07-20,South,Office Supplies,Monitor Stand,Online,15,1799,0,26985
+ORD-1110,2025-07-21,East,Clothing,Winter Jacket,Online,7,3499,5,23268
+ORD-1111,2025-07-21,Central,Electronics,Smart Watch,Distributor,17,5999,0,101983
+ORD-1112,2025-07-22,West,Office Supplies,Office Chair,Online,19,8999,0,170981
+ORD-1113,2025-07-22,West,Home & Kitchen,Dinner Set,Distributor,20,2199,0,43980
+ORD-1114,2025-07-23,South,Clothing,Running Shoes,Distributor,20,2999,0,59980
+ORD-1115,2025-07-24,North,Home & Kitchen,Dinner Set,Online,20,2199,0,43980
+ORD-1116,2025-07-26,West,Office Supplies,Desk Organizer,Retail Store,1,899,0,899
+ORD-1117,2025-07-26,Central,Home & Kitchen,Mixer Grinder,Online,15,3299,5,47011
+ORD-1118,2025-07-27,East,Electronics,Smart Watch,Retail Store,11,5999,0,65989
+ORD-1119,2025-08-02,East,Office Supplies,Notebook Pack,Distributor,1,499,5,474
+ORD-1120,2025-08-02,West,Electronics,Smart Watch,Online,27,5999,10,145776
+ORD-1121,2025-08-08,South,Electronics,Smart Watch,Retail Store,1,5999,0,5999
+ORD-1122,2025-08-08,East,Clothing,Running Shoes,Online,22,2999,0,65978
+ORD-1123,2025-08-08,South,Home & Kitchen,Mixer Grinder,Distributor,17,3299,0,56083
+ORD-1124,2025-08-09,North,Electronics,Smart Watch,Online,20,5999,5,113981
+ORD-1125,2025-08-11,North,Home & Kitchen,Table Lamp,Retail Store,28,1299,5,34553
+ORD-1126,2025-08-13,East,Clothing,Cotton T-Shirt,Online,1,799,5,759
+ORD-1127,2025-08-15,North,Electronics,Power Bank,Online,13,1499,0,19487
+ORD-1128,2025-08-15,West,Electronics,Power Bank,Retail Store,18,1499,10,24284
+ORD-1129,2025-08-19,South,Electronics,Power Bank,Online,33,1499,0,49467
+ORD-1130,2025-08-22,West,Electronics,Wireless Earbuds,Online,24,2499,15,50980
+ORD-1131,2025-08-22,South,Electronics,Wireless Earbuds,Online,24,2499,0,59976
+ORD-1132,2025-08-23,East,Electronics,Bluetooth Speaker,Retail Store,16,3499,0,55984
+ORD-1133,2025-08-26,Central,Home & Kitchen,Table Lamp,Retail Store,11,1299,0,14289
+ORD-1134,2025-08-28,South,Electronics,Power Bank,Retail Store,9,1499,0,13491
+ORD-1135,2025-09-01,West,Home & Kitchen,Air Fryer,Distributor,19,6499,0,123481
+ORD-1136,2025-09-02,North,Electronics,Wireless Earbuds,Distributor,3,2499,5,7122
+ORD-1137,2025-09-02,North,Clothing,Running Shoes,Retail Store,18,2999,5,51283
+ORD-1138,2025-09-05,South,Electronics,Smart Watch,Retail Store,30,5999,10,161973
+ORD-1139,2025-09-08,North,Clothing,Denim Jeans,Retail Store,1,1899,5,1804
+ORD-1140,2025-09-08,West,Electronics,Wireless Earbuds,Online,15,2499,15,31862
+ORD-1141,2025-09-08,West,Home & Kitchen,Dinner Set,Retail Store,19,2199,10,37603
+ORD-1142,2025-09-09,North,Home & Kitchen,Dinner Set,Retail Store,12,2199,10,23749
+ORD-1143,2025-09-09,West,Electronics,Bluetooth Speaker,Online,9,3499,5,29916
+ORD-1144,2025-09-10,South,Clothing,Running Shoes,Distributor,15,2999,5,42736
+ORD-1145,2025-09-12,North,Home & Kitchen,Dinner Set,Distributor,2,2199,10,3958
+ORD-1146,2025-09-12,West,Electronics,Power Bank,Online,22,1499,5,31329
+ORD-1147,2025-09-13,North,Clothing,Cotton T-Shirt,Retail Store,21,799,0,16779
+ORD-1148,2025-09-17,Central,Electronics,Power Bank,Online,19,1499,5,27057
+ORD-1149,2025-09-18,South,Office Supplies,Desk Organizer,Online,10,899,15,7642
+ORD-1150,2025-09-18,West,Home & Kitchen,Dinner Set,Distributor,24,2199,5,50137
+ORD-1151,2025-09-19,South,Clothing,Cotton T-Shirt,Distributor,30,799,0,23970
+ORD-1152,2025-09-19,Central,Home & Kitchen,Mixer Grinder,Distributor,14,3299,0,46186
+ORD-1153,2025-09-25,Central,Clothing,Winter Jacket,Distributor,13,3499,10,40938
+ORD-1154,2025-09-25,East,Office Supplies,Office Chair,Online,5,8999,0,44995
+ORD-1155,2025-09-26,West,Clothing,Winter Jacket,Retail Store,23,3499,5,76453
+ORD-1156,2025-09-26,North,Electronics,Power Bank,Online,10,1499,15,12742
+ORD-1157,2025-09-26,South,Home & Kitchen,Mixer Grinder,Online,7,3299,5,21938
+ORD-1158,2025-09-26,Central,Office Supplies,Notebook Pack,Retail Store,5,499,5,2370
+ORD-1159,2025-10-01,West,Electronics,Bluetooth Speaker,Online,18,3499,10,56684
+ORD-1160,2025-10-01,North,Clothing,Winter Jacket,Online,18,3499,0,62982
+ORD-1161,2025-10-02,West,Electronics,Power Bank,Distributor,26,1499,5,37025
+ORD-1162,2025-10-02,West,Clothing,Cotton T-Shirt,Distributor,36,799,0,28764
+ORD-1163,2025-10-05,West,Office Supplies,Notebook Pack,Retail Store,9,499,0,4491
+ORD-1164,2025-10-06,West,Electronics,Wireless Earbuds,Online,25,2499,0,62475
+ORD-1165,2025-10-07,West,Home & Kitchen,Table Lamp,Retail Store,11,1299,0,14289
+ORD-1166,2025-10-08,West,Office Supplies,Notebook Pack,Online,27,499,0,13473
+ORD-1167,2025-10-10,South,Office Supplies,Desk Organizer,Retail Store,11,899,0,9889
+ORD-1168,2025-10-11,South,Home & Kitchen,Dinner Set,Online,1,2199,15,1869
+ORD-1169,2025-10-11,West,Clothing,Cotton T-Shirt,Retail Store,13,799,0,10387
+ORD-1170,2025-10-12,East,Home & Kitchen,Table Lamp,Distributor,14,1299,15,15458
+ORD-1171,2025-10-14,North,Home & Kitchen,Dinner Set,Distributor,24,2199,5,50137
+ORD-1172,2025-10-15,East,Home & Kitchen,Air Fryer,Distributor,1,6499,10,5849
+ORD-1173,2025-10-16,North,Office Supplies,Office Chair,Online,7,8999,15,53544
+ORD-1174,2025-10-16,West,Home & Kitchen,Mixer Grinder,Distributor,17,3299,0,56083
+ORD-1175,2025-10-16,North,Clothing,Cotton T-Shirt,Online,3,799,0,2397
+ORD-1176,2025-10-18,South,Home & Kitchen,Dinner Set,Distributor,17,2199,10,33645
+ORD-1177,2025-10-18,East,Electronics,Smart Watch,Online,6,5999,0,35994
+ORD-1178,2025-10-20,West,Home & Kitchen,Air Fryer,Distributor,24,6499,15,132580
+ORD-1179,2025-10-21,West,Home & Kitchen,Mixer Grinder,Retail Store,25,3299,5,78351
+ORD-1180,2025-10-21,West,Office Supplies,Office Chair,Online,16,8999,0,143984
+ORD-1181,2025-10-23,West,Clothing,Denim Jeans,Retail Store,24,1899,0,45576
+ORD-1182,2025-10-24,West,Electronics,Power Bank,Distributor,34,1499,0,50966
+ORD-1183,2025-10-24,West,Home & Kitchen,Air Fryer,Distributor,30,6499,10,175473
+ORD-1184,2025-10-25,West,Electronics,Bluetooth Speaker,Distributor,6,3499,0,20994
+ORD-1185,2025-10-28,North,Home & Kitchen,Table Lamp,Distributor,9,1299,10,10522
+ORD-1186,2025-11-02,North,Clothing,Running Shoes,Distributor,17,2999,10,45885
+ORD-1187,2025-11-04,Central,Home & Kitchen,Dinner Set,Retail Store,14,2199,15,26168
+ORD-1188,2025-11-06,North,Home & Kitchen,Air Fryer,Retail Store,7,6499,10,40944
+ORD-1189,2025-11-06,West,Office Supplies,Notebook Pack,Distributor,20,499,0,9980
+ORD-1190,2025-11-06,East,Home & Kitchen,Dinner Set,Retail Store,5,2199,10,9896
+ORD-1191,2025-11-08,West,Home & Kitchen,Air Fryer,Distributor,8,6499,10,46793
+ORD-1192,2025-11-08,North,Electronics,Bluetooth Speaker,Distributor,10,3499,5,33240
+ORD-1193,2025-11-09,West,Office Supplies,Office Chair,Distributor,34,8999,15,260071
+ORD-1194,2025-11-10,South,Electronics,Power Bank,Retail Store,17,1499,0,25483
+ORD-1195,2025-11-10,North,Electronics,Power Bank,Online,17,1499,0,25483
+ORD-1196,2025-11-11,North,Home & Kitchen,Table Lamp,Distributor,10,1299,0,12990
+ORD-1197,2025-11-11,South,Clothing,Winter Jacket,Retail Store,28,3499,10,88175
+ORD-1198,2025-11-12,Central,Home & Kitchen,Table Lamp,Online,8,1299,5,9872
+ORD-1199,2025-11-12,West,Home & Kitchen,Mixer Grinder,Distributor,32,3299,0,105568
+ORD-1200,2025-11-13,South,Electronics,Smart Watch,Distributor,19,5999,10,102583
+ORD-1201,2025-11-14,West,Office Supplies,Desk Organizer,Distributor,18,899,0,16182
+ORD-1202,2025-11-15,South,Clothing,Running Shoes,Retail Store,14,2999,15,35688
+ORD-1203,2025-11-15,North,Clothing,Cotton T-Shirt,Distributor,20,799,15,13583
+ORD-1204,2025-11-17,East,Office Supplies,Notebook Pack,Retail Store,6,499,0,2994
+ORD-1205,2025-11-17,East,Electronics,Power Bank,Online,16,1499,0,23984
+ORD-1206,2025-11-18,East,Home & Kitchen,Table Lamp,Retail Store,14,1299,5,17277
+ORD-1207,2025-11-19,West,Home & Kitchen,Table Lamp,Online,11,1299,5,13575
+ORD-1208,2025-11-19,North,Clothing,Winter Jacket,Distributor,6,3499,0,20994
+ORD-1209,2025-11-19,North,Home & Kitchen,Dinner Set,Retail Store,12,2199,0,26388
+ORD-1210,2025-11-20,North,Office Supplies,Desk Organizer,Distributor,7,899,15,5349
+ORD-1211,2025-11-24,West,Home & Kitchen,Dinner Set,Retail Store,20,2199,0,43980
+ORD-1212,2025-11-25,West,Electronics,Power Bank,Retail Store,17,1499,10,22935
+ORD-1213,2025-11-27,South,Clothing,Denim Jeans,Retail Store,20,1899,5,36081
+ORD-1214,2025-11-27,South,Clothing,Winter Jacket,Distributor,19,3499,0,66481
+ORD-1215,2025-12-01,West,Clothing,Winter Jacket,Retail Store,1,3499,0,3499
+ORD-1216,2025-12-01,South,Clothing,Winter Jacket,Online,23,3499,0,80477
+ORD-1217,2025-12-02,West,Electronics,Smart Watch,Distributor,15,5999,15,76487
+ORD-1218,2025-12-02,West,Office Supplies,Notebook Pack,Distributor,15,499,10,6736
+ORD-1219,2025-12-03,West,Home & Kitchen,Air Fryer,Distributor,8,6499,0,51992
+ORD-1220,2025-12-06,South,Office Supplies,Monitor Stand,Distributor,37,1799,10,59907
+ORD-1221,2025-12-08,West,Home & Kitchen,Table Lamp,Retail Store,26,1299,0,33774
+ORD-1222,2025-12-09,Central,Clothing,Cotton T-Shirt,Distributor,13,799,5,9868
+ORD-1223,2025-12-10,West,Electronics,Wireless Earbuds,Online,15,2499,10,33736
+ORD-1224,2025-12-12,East,Office Supplies,Desk Organizer,Retail Store,17,899,0,15283
+ORD-1225,2025-12-13,South,Office Supplies,Desk Organizer,Online,13,899,0,11687
+ORD-1226,2025-12-14,West,Clothing,Running Shoes,Online,12,2999,5,34189
+ORD-1227,2025-12-15,North,Clothing,Winter Jacket,Distributor,18,3499,15,53535
+ORD-1228,2025-12-15,West,Clothing,Winter Jacket,Online,37,3499,10,116517
+ORD-1229,2025-12-17,South,Home & Kitchen,Mixer Grinder,Retail Store,15,3299,10,44536
+ORD-1230,2025-12-17,East,Office Supplies,Desk Organizer,Distributor,10,899,0,8990
+ORD-1231,2025-12-18,South,Office Supplies,Monitor Stand,Distributor,8,1799,0,14392
+ORD-1232,2025-12-20,South,Office Supplies,Office Chair,Distributor,4,8999,0,35996
+ORD-1233,2025-12-21,West,Electronics,Wireless Earbuds,Distributor,25,2499,10,56228
+ORD-1234,2025-12-22,East,Electronics,Smart Watch,Distributor,16,5999,15,81586
+ORD-1235,2025-12-23,North,Electronics,Power Bank,Distributor,17,1499,0,25483
+ORD-1236,2025-12-24,Central,Home & Kitchen,Air Fryer,Online,7,6499,0,45493
+ORD-1237,2025-12-26,West,Office Supplies,Monitor Stand,Online,4,1799,15,6117
+ORD-1238,2025-12-26,Central,Home & Kitchen,Air Fryer,Distributor,9,6499,0,58491
+ORD-1239,2025-12-27,West,Home & Kitchen,Mixer Grinder,Distributor,6,3299,15,16825
+ORD-1240,2025-12-28,West,Electronics,Power Bank,Distributor,19,1499,0,28481
